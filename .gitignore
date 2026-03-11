@@ -32,6 +32,9 @@ bin/
 
 run/
 
+# local mod JARs (copy manually from sibling repos)
+libs/*.jar
+
 # java
 
 hs_err_*.log
