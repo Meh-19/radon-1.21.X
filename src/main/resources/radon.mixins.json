@@ -1,9 +1,8 @@
 {
 	"required": true,
-	"package": "net.meh.argon.mixin",
+	"package": "net.meh.radon.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
